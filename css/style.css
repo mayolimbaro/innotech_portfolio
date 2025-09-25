@@ -1,0 +1,85 @@
+.custom-navbar {
+  background-color: #1e1147 !important;
+  }
+
+.navbar-brand span {
+  color: #fbbf24;
+}
+
+.hero-section {
+  background: url('../img/hero.jpg') no-repeat center center;
+  background-size: cover;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-section h1 {
+  color: #f8c952;
+}
+
+.hero-section p {
+  color: #fefefe;
+  font-weight: bold;
+}
+
+.btn-gold {
+  background-color: #fbbf24; 
+  color: #000;
+  font-weight: bold;
+  border: none;
+}
+
+.btn-gold:hover {
+  background-color: #669899;
+  color: #f7f7f7;
+}
+
+.text-gold {
+  color: #fbbf24;
+}
+
+#portfolio .card {
+  transition: transform 0.3s;
+}
+
+#portfolio .card:hover {
+  transform: translateY(-10px) scale(1.05);
+  border: 2px solid #fbbf24;
+}
+
+#services .card:hover {
+  border: 2px solid #fbbf24;
+}
+
+.custom-footer {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+.custom-footer a {
+  text-decoration: none;
+  color: #fbbf24;
+}
+
+.custom-footer a:hover {
+  text-decoration: underline;
+}
+
+.custom-services-bg {
+  background-color: #1e1147; 
+  color: #fff;              
+}
+
+.custom-portfolio-bg {
+  background-color: #1e1147; 
+  color: #fff;              
+}
+
+.custom-contact-bg {
+  background-color: #130a3f;
+  color: #fff;              
+}
